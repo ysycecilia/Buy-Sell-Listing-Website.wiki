@@ -24,8 +24,8 @@ Stretch
 
 ### 👍 ERD
 ![Pasted Graphic 2](https://user-images.githubusercontent.com/50991907/123531903-63c2fa80-d6d6-11eb-9767-b47fee75382c.png)
-	- routes
 
-	- wireframes 
-	- setup env (github, database…)
-	- assign work 
+### Routes
+### Wireframes 
+### Setup env (github, database…)
+### Assign work 
