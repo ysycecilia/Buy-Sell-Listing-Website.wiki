@@ -28,7 +28,7 @@ Stretch
 ### Routes
 * display home page with all avaliable listings  `get /home`
 * display a specific listing  `get /listings/:id`
-* display user's info  `get /:userId`
+* display a user's info  `get /:userId`
 * display all listings created by one user  `get /:userId/listings`
 * display all favourited/saved listings by one user  `get /:userId/favourites`
 * create a new listing  `post /listings`
