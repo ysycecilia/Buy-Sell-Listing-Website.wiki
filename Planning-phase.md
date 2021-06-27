@@ -37,3 +37,11 @@ Stretch
 ### Wireframes 
 ### Setup env (github, database…)
 ### Assign work 
+
+
+***
+
+References：
+CDN 
+https://imagekit.io/blog/what-is-image-cdn-guide/
+https://robert-keller22.medium.com/upload-and-download-images-to-a-postgres-db-node-js-92e43f232ae4
