@@ -6,7 +6,7 @@
 MVP
 * As a user, I want to see all available items, because I want to buy something
 * As a user, I want to filter price within a range, because I want to buy something under my budget
-* As a user, I want to be able to create a listing buy/sell, because I need to buy/sell a item
+* As a user, I want to be able to create a listing buy/sell, because I need to buy/sell an item
 * As a user, I want to be able to view my listings in one place, because I want to know if others can see it
 * As a user, I want to be able to delete my listings, because it's not available for sale any more
 * As a user, I want to be able to edit my listings, because I want to update the info
@@ -26,6 +26,14 @@ Stretch
 ![Pasted Graphic 2](https://user-images.githubusercontent.com/50991907/123531903-63c2fa80-d6d6-11eb-9767-b47fee75382c.png)
 
 ### Routes
+* the home page and all avaliable listings  get /home
+* display a specific listing  `get /listings/:id`
+* display user's info  `get /:userId`
+* display all listings created by one user  `get /:userId/listings`
+* display all favourited/saved listings by one user  `get /:userId/favourites`
+* create a new listing  `post /listings`
+* update/edit a existing listing  `post /listings/:id`
+* delete a existing listing  `delete /listings/:id/delete`
 ### Wireframes 
 ### Setup env (github, database…)
 ### Assign work 
