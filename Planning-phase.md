@@ -26,7 +26,7 @@ Stretch
 ![Pasted Graphic 2](https://user-images.githubusercontent.com/50991907/123531903-63c2fa80-d6d6-11eb-9767-b47fee75382c.png)
 
 ### Routes
-* the home page and all avaliable listings  `get /home`
+* display home page with all avaliable listings  `get /home`
 * display a specific listing  `get /listings/:id`
 * display user's info  `get /:userId`
 * display all listings created by one user  `get /:userId/listings`
