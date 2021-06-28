@@ -23,7 +23,7 @@ Stretch
 * As a user, I want to update an avatar, because I like to use the pic I like
 
 ### 👍 ERD
-![Pasted Graphic 2](https://user-images.githubusercontent.com/50991907/123531903-63c2fa80-d6d6-11eb-9767-b47fee75382c.png)
+<img width="784" alt="Screen_Shot_2021-06-27_at_8 32 16_PM" src="https://user-images.githubusercontent.com/50991907/123564648-2f0f7b80-d788-11eb-91bf-376a2f0bdacb.png">
 
 ### Routes
 * display home page with all avaliable listings  `get /home`
