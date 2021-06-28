@@ -23,7 +23,7 @@ Stretch
 * As a user, I want to update an avatar, because I like to use the pic I like
 
 ### 👍 ERD
-<img width="784" alt="Screen_Shot_2021-06-27_at_8 32 16_PM" src="https://user-images.githubusercontent.com/50991907/123564648-2f0f7b80-d788-11eb-91bf-376a2f0bdacb.png">
+![](https://cdn.discordapp.com/attachments/858071324554690570/859110098675826728/Screen_Shot_2021-06-28_at_12.36.27_PM.png)
 
 ### Routes
 * display home page with all avaliable listings  `get /home`
